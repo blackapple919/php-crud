@@ -25,4 +25,5 @@ while($row = $result->fetch_assoc()){
   </td>
 </tr>
 <?php } ?>
+echo "TEST GIT";
 </table>
