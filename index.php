@@ -25,4 +25,5 @@ while($row = $result->fetch_assoc()){
   </td>
 </tr>
 <?php } ?>
+echo "HELLO FROM GITHUB " . date("H:i:s");
 </table>
